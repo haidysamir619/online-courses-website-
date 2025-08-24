@@ -1,0 +1,833 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --assest-color: #ffc107;
+  --padding-space: 100px;
+  --dark-bg: rgba(0, 0, 0, 0.7);
+  --white-text: #fff;
+  --black-text: #000;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/*start nav */
+nav {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+nav a {
+  text-transform: capitalize;
+  font-size: 30px !important;
+  margin-right: 10px;
+}
+
+/*end nav*/
+/*start hero*/
+
+.hero {
+  position: relative;
+  /*  height: 100vh;*/
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero-content {
+  position: absolute;
+  width: 1000px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.hero-content h1 {
+  font-size: 80px;
+  margin-bottom: 15px;
+  color: var(--assest-color);
+}
+
+.hero-content h2 {
+  font-size: 45px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.hero-content a {
+  padding: 12px 24px;
+  background-color: var(--assest-color);
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 30px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+/*end hero*/
+/*start why us*/
+.why-us {
+  padding-top: var(--padding-space);
+  padding-bottom: var(--padding-space);
+  /*
+background: linear-gradient(to top, var(--assest-color), var(--black-text));*/
+  background-color: rgba(255, 193, 7, 0.6);
+}
+.why-us h2 {
+  font-size: 60px;
+  text-transform: capitalize;
+  text-align: center;
+  color: var(--black-text);
+}
+.why-us .box {
+  text-align: center;
+  margin-top: 80px;
+  padding: 20px 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+.why-us i {
+  display: block;
+  font-size: 80px;
+  color: var(--assest-color);
+}
+.why-us h3 {
+  color: var(--white-text);
+  font-size: 30px;
+  text-transform: capitalize;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.why-us p {
+  font-size: 25px;
+  color: var(--white-text);
+  text-transform: capitalize;
+}
+/*end why us*/
+/*start popular-courses*/
+.popular-courses {
+  padding-top: var(--padding-space);
+  padding-bottom: var(--padding-space);
+  background-color: var(--dark-bg);
+}
+.popular-courses h2 {
+  font-size: 60px;
+  text-transform: capitalize;
+  text-align: center;
+  color: var(--white-text);
+}
+.popular-courses p {
+  font-size: 35px;
+  text-transform: capitalize;
+  text-align: center;
+  color: var(--assest-color);
+  margin-bottom: 60px;
+}
+.popular-courses img {
+  width: 100%;
+  height: 400px;
+}
+.popular-courses .box {
+  background-color: var(--white-text);
+  padding: 20px;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* يخلي الزرار يفضل تحت */
+  height: 100%;
+}
+
+.popular-courses .box:hover {
+  box-shadow: 2px 2px 5px 5px var(--assest-color);
+}
+.popular-courses .box h3 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: var(--dark-bg);
+  font-size: 40px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+.popular-courses h4 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: var(--dark-bg);
+  font-size: 35px;
+  text-transform: capitalize;
+}
+.popular-courses h4 i {
+  color: var(--black-text);
+  margin-right: 10px;
+}
+.popular-courses .rate i {
+  color: var(--dark-bg);
+}
+.popular-courses .rate i.clicked {
+  color: var(--assest-color);
+}
+.popular-courses .box a {
+  display: block;
+  font-size: 30px;
+  background-color: var(--assest-color);
+  color: var(--white-text);
+  text-decoration: none;
+  padding: 10px 30px;
+  text-transform: capitalize;
+  margin-top: 30px;
+  text-align: center;
+  margin-top: auto; /* يزق الزرار لتحت */
+}
+/*end popular-courses*/
+/*start testimonial*/
+.testimonial {
+  padding-top: var(--padding-space);
+  padding-bottom: var(--padding-space);
+  background-color: rgba(255, 193, 7, 0.5);
+}
+.testimonial h2 {
+  font-size: 60px;
+  text-transform: capitalize;
+  text-align: center;
+  color: var(--black-text);
+}
+.testimonial p {
+  font-size: 35px;
+  text-transform: capitalize;
+  text-align: center;
+  color: var(--dark-bg);
+  margin-bottom: 30px;
+}
+#testimonialCarousel {
+  margin-top: 40px !important;
+}
+.left-one {
+  margin-left: 30px !important;
+}
+.right-one {
+  margin-right: 30px;
+}
+/* السهمين */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--dark-bg) !important; /* لون أصفر */
+  padding: 20px; /* حجم أكبر */
+  border-radius: 50%; /* شكل دائري */
+  background-size: 60% 60%; /* حجم الأيقونة */
+  background-position: center;
+}
+
+/* ممكن تضيف ظل خفيف للسهم */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.card {
+  width: 100%;
+  max-width: 800px; /* أو أي قيمة مناسبة */
+  height: auto;
+  overflow: visible;
+}
+
+.start-learning {
+  padding-top: var(--padding-space);
+  padding-bottom: var(--padding-space);
+}
+.start-learning h2 {
+  font-size: 50px;
+  text-transform: capitalize;
+}
+.start-learning p {
+  font-size: 35px;
+  color: var(--assest-color);
+  width: 80%;
+  margin: auto;
+}
+.start-learning a {
+  font-size: 30px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+.pricing {
+  padding-top: var(--padding-space);
+  padding-bottom: var(--padding-space);
+  background-color: rgba(255, 193, 7, 0.7);
+}
+.pricing h2 {
+  font-size: 60px;
+  text-transform: capitalize;
+  text-align: center;
+  color: var(--black-text);
+}
+.pricing p {
+  font-size: 35px;
+  color: var(--dark-bg);
+  text-transform: capitalize;
+  text-align: center;
+}
+.pricing .box {
+  position: relative;
+  background-color: var(--white-text);
+  text-align: center;
+  text-transform: capitalize;
+}
+.pricing .box h3 {
+  color: var(--assest-color);
+  font-size: 40px;
+  background-color: var(--dark-bg);
+  padding: 30px 10px;
+  margin-top: 0 !important;
+}
+.pricing .box:hover {
+  box-shadow: 5px 5px 10px 7px var(--dark-bg);
+}
+.pricing .box ul {
+  list-style: none;
+  padding: 0;
+}
+.pricing .box ul li {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.pricing .box h4 {
+  font-size: 35px;
+
+  margin-bottom: 20px;
+  text-transform: lowercase;
+}
+.pricing .box h4 span {
+  font-size: 25px;
+}
+
+.pricing .box a {
+  position: absolute;
+  width: 75%;
+  margin-left: 12.5%;
+  bottom: 30px;
+  display: block;
+  text-decoration: none;
+  font-size: 30px;
+  padding: 12px 24px;
+  background-color: var(--assest-color);
+  color: #000;
+  font-weight: bold;
+  font-size: 30px;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+/* --- Fix pricing button at the bottom --- */
+.pricing .box {
+  display: flex;
+  padding-bottom: 10px;
+  flex-direction: column;
+  justify-content: flex-start; /* المحتوى فوق */
+  /* مسافة تحت بسيطة للزرار */
+  min-height: 0; /* سيبيه يتمدّد طبيعي */
+  position: relative; /* ينفع تسيبيها موجودة */
+}
+
+.pricing .box a {
+  position: static !important; /* إلغاء absolute القديم */
+  bottom: auto !important;
+  display: block;
+  width: 75%;
+  margin: auto auto 0; /* يخلي الزرار في الآخر تحت ومتمركز */
+  transform: none !important;
+}
+
+.Faq {
+  padding-top: var(--padding-space);
+  padding-bottom: var(--padding-space);
+}
+.Faq h2 {
+  color: var(--white-text);
+  font-size: 50px;
+}
+.accordion {
+  margin-top: 50px;
+}
+.accordion-button:not(.collapsed) {
+  background-color: var(--assest-color);
+  color: #fff;
+}
+.accordion-button,
+.accordion-body {
+  font-size: 25px;
+}
+
+footer {
+  background-color: rgba(255, 193, 7, 0.5);
+  font-size: 25px;
+}
+footer h4 {
+  font-size: 30px;
+}
+footer h6 {
+  font-size: 25px;
+}
+.scroll {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+}
+.scroll a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff;
+  display: block;
+  text-decoration: none;
+  box-shadow: 5px 5px 10px 10px var(--dark-bg);
+}
+.scroll i {
+  display: block;
+  text-align: center;
+  font-size: 60px;
+  line-height: 100px;
+  color: var(--assest-color);
+}
+/*start media*/
+/* Extra small (phones) */
+@media (max-width: 575.98px) {
+  .container {
+    max-width: 100%;
+  }
+
+  :root {
+    --padding-space: 30px;
+  }
+  /*start nav */
+  .navbar-toggler {
+    outline: 0;
+  }
+  nav a.navbar-brand {
+    font-size: 26px !important;
+    margin-right: 0;
+  }
+  nav a {
+    font-size: 18px !important;
+    margin-right: 0;
+  }
+  nav button,
+  button:focus,
+  button:active {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  /*end nav*/
+  /*start hero*/
+
+  .hero-content {
+    position: absolute;
+    width: 300px !important;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+  }
+
+  .hero-content h2 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .hero-content a {
+    padding: 6px 12px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  /*end hero*/
+  /*start why us*/
+
+  .why-us h2 {
+    font-size: 30px;
+  }
+  .why-us .box {
+    text-align: center;
+    margin-top: 40px;
+    padding: 10px 5px;
+  }
+  .why-us .box {
+    width: 250px !important;
+    margin: 20px auto !important; /* فوق وتحت 20px، يمين وشمال auto */
+  }
+
+  .why-us i {
+    display: block;
+    font-size: 60px;
+    color: var(--assest-color);
+  }
+  .why-us h3 {
+    color: var(--white-text);
+    font-size: 20px;
+    text-transform: capitalize;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  .why-us p {
+    font-size: 18px;
+  }
+
+  /*end why us*/
+  /*start popular-courses*/
+
+  .popular-courses h2 {
+    font-size: 25px;
+  }
+  .popular-courses p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    margin-top: 20;
+  }
+  .popular-courses img {
+    width: 90%;
+    display: block;
+    margin: auto !important;
+    height: 200px;
+  }
+  .popular-courses .box {
+    background-color: var(--white-text);
+
+    width: 250px !important;
+    margin: auto;
+  }
+
+  .popular-courses .box h3 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+  .popular-courses h4 {
+    font-size: 18px;
+  }
+
+  .popular-courses .box a {
+    display: block;
+    font-size: 20px;
+    background-color: var(--assest-color);
+    color: var(--white-text);
+    text-decoration: none;
+    padding: 10px 30px;
+    text-transform: capitalize;
+    margin-top: 30px;
+    text-align: center;
+  }
+  /*end popular-courses*/
+  /*start testimonial*/
+  .testimonial {
+    background-color: rgba(255, 193, 7, 0.5);
+  }
+  .testimonial h2 {
+    font-size: 25px;
+  }
+  .testimonial p {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  #testimonialCarousel {
+    margin-top: 20px !important;
+  }
+  .card {
+    width: 90% !important; /* ياخد 90% من الشاشة */
+    max-width: 100% !important;
+  }
+
+  .carousel-item p {
+    white-space: normal !important;
+    word-break: break-word;
+    font-size: 16px; /* أصغر شوية للموبايل */
+  }
+
+  .left-one {
+    margin-left: 40px !important;
+    width: 20px;
+    height: 20px;
+  }
+  .right-one {
+    margin-right: 40px !important;
+    width: 20px;
+    height: 20px;
+  }
+  /* السهمين */
+
+  .start-learning {
+    padding-top: var(--padding-space);
+    padding-bottom: var(--padding-space);
+  }
+  .start-learning h2 {
+    font-size: 25px;
+  }
+  .start-learning p {
+    font-size: 18px;
+  }
+  .start-learning a {
+    font-size: 16px;
+  }
+  .pricing h2 {
+    font-size: 25px;
+  }
+  .pricing p {
+    font-size: 20px;
+  }
+  .pricing .box {
+    width: 70%;
+    margin: auto;
+    height: 100%;
+  }
+  .pricing .box h3 {
+    color: var(--assest-color);
+    font-size: 22px;
+  }
+
+  .pricing .box ul li {
+    font-size: 20px;
+  }
+  .pricing .box h4 {
+    font-size: 18px;
+  }
+  .pricing .box h4 span {
+    font-size: 18px;
+  }
+  .pricing .box a {
+    font-size: 14px;
+  }
+
+  .Faq h2 {
+    font-size: 25px;
+  }
+
+  .accordion-button,
+  .accordion-body {
+    font-size: 20px;
+  }
+
+  footer {
+    font-size: 20px;
+  }
+  footer h4 {
+    font-size: 20px;
+  }
+  footer h6 {
+    font-size: 25px;
+  }
+  .scroll {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+  }
+  .scroll a {
+    width: 50px;
+    height: 50px;
+    box-shadow: 2px 2px 6px 6px var(--dark-bg);
+  }
+  .scroll i {
+    font-size: 30px;
+    line-height: 50px;
+
+  }
+}
+/* Small (landscape phones) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .container {
+    max-width: 750px;
+  }
+
+  .why-us .box {
+    height: 300px !important;
+    width: 100%;
+  }
+  .popular-courses .box {
+    width: 500px !important;
+    margin: auto;
+  }
+  .left-one {
+    margin-left: 50px !important;
+  }
+  .right-one {
+    margin-right: 50px !important;
+  }
+  .start-learning h2 {
+    font-size: 30px;
+  }
+  .start-learning p {
+    font-size: 22px;
+  }
+  .start-learning a {
+    font-size: 20px;
+  }
+
+  .pricing h2 {
+    font-size: 35px;
+  }
+  .pricing p {
+    font-size: 30px;
+  }
+  .pricing .box {
+    width: 80%;
+    margin: auto;
+    height: 100%;
+  }
+  .pricing .box h3 {
+    color: var(--assest-color);
+    font-size: 26px;
+  }
+
+  .pricing .box ul li {
+    font-size: 24px;
+  }
+  .pricing .box h4 {
+    font-size: 22px;
+  }
+  .pricing .box h4 span {
+    font-size: 22px;
+  }
+  .pricing .box a {
+    font-size: 18px;
+  }
+    .Faq h2 {
+    font-size: 35px;
+  }
+
+  .accordion-button,
+  .accordion-body {
+    font-size: 26px;
+  }
+
+  footer {
+    font-size: 22px;
+  }
+  footer h4 {
+    font-size: 22px;
+  }
+  footer h6 {
+    font-size: 25px;
+  }
+}
+
+/* Medium (tablets) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .container {
+    max-width: 970px;
+  }
+
+  .why-us .box {
+    height: 300px;
+    width: 100%;
+  }
+  .left-one {
+    margin-left: 90px !important;
+  }
+  .right-one {
+    margin-right: 90px !important;
+  }
+  .start-learning h2 {
+    font-size: 35px;
+  }
+  .start-learning p {
+    font-size: 26px;
+  }
+  .start-learning a {
+    font-size: 22px;
+  }
+
+  .pricing h2 {
+    font-size: 40px;
+  }
+  .pricing p {
+    font-size: 35px;
+  }
+
+  .pricing .box h3 {
+    color: var(--assest-color);
+    font-size: 30px;
+  }
+
+  .pricing .box ul li {
+    font-size: 30px;
+  }
+  .pricing .box h4 {
+    font-size: 28px;
+  }
+  .pricing .box h4 span {
+    font-size: 28px;
+  }
+  .pricing .box a {
+    font-size: 22px;
+  }
+      .Faq h2 {
+    font-size: 40px;
+  }
+
+  .accordion-button,
+  .accordion-body {
+    font-size: 30px;
+  }
+
+  footer {
+    font-size: 26px;
+  }
+  footer h4 {
+    font-size: 26px;
+  }
+  footer h6 {
+    font-size: 25px;
+  }
+}
+
+/* Large (laptops) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .container {
+    max-width: 1120px;
+  }
+  .why-us .box {
+    height: 300px;
+    width: 100%;
+  }
+  .start-learning h2 {
+    font-size: 40px;
+  }
+  .start-learning p {
+    font-size: 32px;
+  }
+  .start-learning a {
+    font-size: 28px;
+  }
+}
+/* Extra large (desktops) */
+@media (min-width: 1200px) {
+  .container {
+    width: 100%;
+    padding: 0 60px;
+  }
+  .why-us .box {
+    height: 300px;
+    width: 100%;
+  }
+}
+/*end media*/
